@@ -15,4 +15,4 @@ Following URLs are created:
 
 /photo/index/id – return a web page displaying all of the photos belonging to that user.
 
-**PHOTOSITE APPLICATION VIEW LINK - ** [](https://github.com/akshithcsueb/PhotoSite/wiki/PhotoSite-Application)
+**PHOTOSITE APPLICATION VIEW LINK -** [https://github.com/akshithcsueb/PhotoSite/wiki/PhotoSite-Application](https://github.com/akshithcsueb/PhotoSite/wiki/PhotoSite-Application)
