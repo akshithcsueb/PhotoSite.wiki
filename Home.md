@@ -9,18 +9,18 @@ This project teaches you how to create a Ruby On Rails application using RubyMin
 
 First, we will start with creating the application by creating three models user, photo, comment and then creating tables, migrating files setup with manually added data. Then we will create controllers and views, we will work on frontend and create the two URLs.
 
-Following URLs are created:
+**<u>Following URLs are created:</u>**
 
 /user/index - displays a list of all users in the database
 
 /photo/index/id – return a web page displaying all of the photos belonging to that user.
 
-**PHOTOSITE APPLICATION VIEW LINK -** [https://github.com/akshithcsueb/PhotoSite/wiki/PhotoSite-Application](https://github.com/akshithcsueb/PhotoSite/wiki/PhotoSite-Application)
+**<u>PHOTOSITE APPLICATION VIEW LINK</u> -** [https://github.com/akshithcsueb/PhotoSite/wiki/PhotoSite-Application](https://github.com/akshithcsueb/PhotoSite/wiki/PhotoSite-Application)
 
-**URL SHOWING HOW TO LAUNCH EC2 INSTANCE -** [https://github.com/akshithcsueb/PhotoSite/wiki/AWS-EC2-Instance-Launching](https://github.com/akshithcsueb/PhotoSite/wiki/AWS-EC2-Instance-Launching)
+**<u>URL SHOWING HOW TO LAUNCH EC2 INSTANCE</u> -** [https://github.com/akshithcsueb/PhotoSite/wiki/AWS-EC2-Instance-Launching](https://github.com/akshithcsueb/PhotoSite/wiki/AWS-EC2-Instance-Launching)
 
-**YOUTUBE VIDEO URL THAT FEATURES GOING OVER HOW YOU CREATED YOUR EC2 CONFIGURED INSTANCE -** []()
+**<u>YOUTUBE VIDEO URL THAT FEATURES GOING OVER HOW YOU CREATED YOUR EC2 CONFIGURED INSTANCE</u> -** []()
 
-**URL SHOWING HOW TO CREATE A DOCKER CONTAINER -** []()
+**<u>URL SHOWING HOW TO CREATE A DOCKER CONTAINER</u> -** []()
 
-**YOUTUBE VIDEO URL THAT FEATURES ON CREATING A DOCKER CONTAINER -** []()
+**<u>YOUTUBE VIDEO URL THAT FEATURES ON CREATING A DOCKER CONTAINER</u> -** []()
