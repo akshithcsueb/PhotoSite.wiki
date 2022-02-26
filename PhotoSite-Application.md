@@ -1,4 +1,4 @@
-**Following URLs are created:**
+**<u>Following URLs are created:<u>**
 
 **localhost:3000/user/index -** Displays a list of all users in the database. 
 
