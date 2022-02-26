@@ -5,7 +5,7 @@ localhost:3000/user/index - displays a list of all users in the database.
 localhost:3000/photo/index/id – return a web page displaying all of the photos belonging to that user.
 
 **Landing Page -**
-![img1.png](/Assets/Images/1/1.png)
+[[Assets/Images/1/1.png]]
 
 **User-1 :**
 ![img1.png](/Assets/Images/1/2.png)
