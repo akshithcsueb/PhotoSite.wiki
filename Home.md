@@ -16,3 +16,11 @@ Following URLs are created:
 /photo/index/id – return a web page displaying all of the photos belonging to that user.
 
 **PHOTOSITE APPLICATION VIEW LINK -** [https://github.com/akshithcsueb/PhotoSite/wiki/PhotoSite-Application](https://github.com/akshithcsueb/PhotoSite/wiki/PhotoSite-Application)
+
+**URL SHOWING HOW TO LAUNCH EC2 INSTANCE -** [https://github.com/akshithcsueb/PhotoSite/wiki/AWS-EC2-Instance-Launching](https://github.com/akshithcsueb/PhotoSite/wiki/AWS-EC2-Instance-Launching)
+
+**YOUTUBE VIDEO URL THAT FEATURES GOING OVER HOW YOU CREATED YOUR EC2 CONFIGURED INSTANCE -** []()
+
+**URL SHOWING HOW TO CREATE A DOCKER CONTAINER -** []()
+
+**YOUTUBE VIDEO URL THAT FEATURES ON CREATING A DOCKER CONTAINER -** []()
