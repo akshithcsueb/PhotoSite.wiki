@@ -21,6 +21,6 @@ First, we will start with creating the application by creating three models user
 
 **<u>YOUTUBE VIDEO URL THAT FEATURES GOING OVER HOW YOU CREATED YOUR EC2 CONFIGURED INSTANCE</u> -** []()
 
-**<u>URL SHOWING HOW TO CREATE A DOCKER CONTAINER</u> -** []()
+**<u>URL SHOWING HOW TO CREATE A DOCKER CONTAINER</u> -** [https://github.com/akshithcsueb/PhotoSite/wiki/Deploying-PhotoSite-Application-to-DockerHub-as-a-Container](https://github.com/akshithcsueb/PhotoSite/wiki/Deploying-PhotoSite-Application-to-DockerHub-as-a-Container)
 
 **<u>YOUTUBE VIDEO URL THAT FEATURES ON CREATING A DOCKER CONTAINER</u> -** []()
