@@ -38,3 +38,16 @@ First, we will start with creating the application by creating three models user
 
 **<u>URL SHOWING THE USAGE INSIDE THE AMAZON AWS CONSOLE</u> -** [https://github.com/akshithcsueb/PhotoSite/wiki/Usage-inside-the-Amazon-AWS-console-and-Discussing-EC2-Versus-Elastic-BeanStalk](https://github.com/akshithcsueb/PhotoSite/wiki/Usage-inside-the-Amazon-AWS-console-and-Discussing-EC2-Versus-Elastic-BeanStalk)
 
+# SECTION 3 - DISCUSSION OF ANYTHING NOT WORKING
+
+**PROJECT IS WORKING SUCCESSFULLY**
+
+# SECTION 4 - YOUTUBE URL
+
+1) show setup of EC2 instance with Ruby on Rails
+2) show setup of EC2 instance with PhotoSite files on S3
+3) show AWS console where deploy EC2 instance
+4) show in browser bringing up PhotoSite 2 urls now deployed on AWS and working
+
+**<u>YOUTUBE VIDEO URL THAT FEATURES THE ENTIRE PROJECT FROM BEGINNING TO END</u> -** [https://www.youtube.com/watch?v=KgVB_XHyFeA](https://www.youtube.com/watch?v=KgVB_XHyFeA)
+
