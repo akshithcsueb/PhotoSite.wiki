@@ -1,4 +1,4 @@
-**<u>Docker Setup</u>** [https://www.youtube.com/watch?v=KfW0tcm7elo](https://www.youtube.com/watch?v=KfW0tcm7elo)
+**<u>Docker Setup</u> -** [https://www.youtube.com/watch?v=KfW0tcm7elo](https://www.youtube.com/watch?v=KfW0tcm7elo)
 
 1. Create docker account in https://hub.docker.com/ . Then sign in to docker.
 
