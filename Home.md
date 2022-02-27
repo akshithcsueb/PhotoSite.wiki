@@ -53,3 +53,9 @@ First, we will start with creating the application by creating three models user
 
 # SECTION 5 - SPECIAL ISSUE 1
 
+[https://github.com/akshithcsueb/PhotoSite/wiki/Special-Issue-1](https://github.com/akshithcsueb/PhotoSite/wiki/Special-Issue-1)
+
+# SECTION 6 - SPECIAL ISSUE 2
+
+
+
