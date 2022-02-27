@@ -1,4 +1,4 @@
-**<u>YouTube URL for creating EC2 Instance - </u>** []()
+**<u>YouTube URL for creating EC2 Instance - </u>** [https://www.youtube.com/watch?v=5wxVzJh1ri8](https://www.youtube.com/watch?v=5wxVzJh1ri8)
 
 1. Go to AWS Management Console. Under Services click on EC2.
 2. Click "Launch Instances" click next until you reach selecting security group.

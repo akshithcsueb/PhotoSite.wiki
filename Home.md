@@ -1,4 +1,5 @@
 # SECTION 1 - INTRO AND PURPOSE
+
 This project teaches you how to create a Ruby On Rails application using RubyMine IDE, here I created a simple PhotoSite application which is an MVC (Model-View-Controller design pattern) based photos-sharing website using Ruby on Rails with SQLite3 database. This project contains three important parts as mentioned below.
 
 1) How to create a Ruby on Rails application PhotoSite, using RubyMine IDE and how to run it on localhost.
@@ -15,12 +16,24 @@ First, we will start with creating the application by creating three models user
 
 /photo/index/id – return a web page displaying all of the photos belonging to that user.
 
-**<u>PHOTOSITE APPLICATION VIEW LINK</u> -** [https://github.com/akshithcsueb/PhotoSite/wiki/PhotoSite-Application](https://github.com/akshithcsueb/PhotoSite/wiki/PhotoSite-Application)
+**<u>PHOTOSITE APPLICATION ON LOCALHOST</u> -** [https://github.com/akshithcsueb/PhotoSite/wiki/PhotoSite-Application](https://github.com/akshithcsueb/PhotoSite/wiki/PhotoSite-Application)
+
+**<u>YOUTUBE VIDEO URL THAT FEATURES ON CREATING PHOTOSITE APPLICATION</u> -** [https://www.youtube.com/watch?v=k9blqsJrhq8](https://www.youtube.com/watch?v=k9blqsJrhq8)
 
 **<u>URL SHOWING HOW TO LAUNCH EC2 INSTANCE</u> -** [https://github.com/akshithcsueb/PhotoSite/wiki/AWS-EC2-Instance-Launching](https://github.com/akshithcsueb/PhotoSite/wiki/AWS-EC2-Instance-Launching)
 
-**<u>YOUTUBE VIDEO URL THAT FEATURES GOING OVER HOW YOU CREATED YOUR EC2 CONFIGURED INSTANCE</u> -** []()
+**<u>YOUTUBE VIDEO URL THAT FEATURES GOING OVER HOW YOU CREATED YOUR EC2 CONFIGURED INSTANCE</u> -** [https://www.youtube.com/watch?v=5wxVzJh1ri8](https://www.youtube.com/watch?v=5wxVzJh1ri8)
 
 **<u>URL SHOWING HOW TO CREATE A DOCKER CONTAINER</u> -** [https://github.com/akshithcsueb/PhotoSite/wiki/Deploying-PhotoSite-Application-to-DockerHub-as-a-Container](https://github.com/akshithcsueb/PhotoSite/wiki/Deploying-PhotoSite-Application-to-DockerHub-as-a-Container)
 
-**<u>YOUTUBE VIDEO URL THAT FEATURES ON CREATING A DOCKER CONTAINER</u> -** []()
+**<u>YOUTUBE VIDEO URL THAT FEATURES ON CREATING A DOCKER CONTAINER</u> -** [https://www.youtube.com/watch?v=KfW0tcm7elo](https://www.youtube.com/watch?v=KfW0tcm7elo)
+
+# SECTION 2 - DEMONSTRATION OF APPLICATION WORKING - SUCCESSFULLY DEPLOYED VIA DOCKER & RUNS
+
+**<u> URL SHOWING HOW TO DEPLOY PHOTOSITE AS A DOCKER CONTAINER</u> -** [https://github.com/akshithcsueb/PhotoSite/wiki/Deploying-PhotoSite-Application-to-DockerHub-as-a-Container](https://github.com/akshithcsueb/PhotoSite/wiki/Deploying-PhotoSite-Application-to-DockerHub-as-a-Container)
+
+**<u> URL SHOWING STEPS ON CREATING S3 BUCKET</u> -** []()
+
+**<u> PHOTOSITE APPLICATION ON EC2</u> -** []()
+
+**<u> URL SHOWING THE USAGE INSIDE THE AMAZON AWS CONSOLE</u> -** []()

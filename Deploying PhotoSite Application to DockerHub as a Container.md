@@ -1,4 +1,4 @@
-**<u>YouTube URL for Deploying PhotoSite Application to DockerHub as a Container -</u>** []()
+**<u>YouTube URL for Deploying PhotoSite Application to DockerHub as a Container -</u>** [https://www.youtube.com/watch?v=KfW0tcm7elo](https://www.youtube.com/watch?v=KfW0tcm7elo)
 
 1. Creating, Running and Pushing image - 
 
