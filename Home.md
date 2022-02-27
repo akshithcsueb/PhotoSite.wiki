@@ -32,7 +32,7 @@ First, we will start with creating the application by creating three models user
 
 **<u> URL SHOWING HOW TO DEPLOY PHOTOSITE AS A DOCKER CONTAINER</u> -** [https://github.com/akshithcsueb/PhotoSite/wiki/Deploying-PhotoSite-Application-to-DockerHub-as-a-Container](https://github.com/akshithcsueb/PhotoSite/wiki/Deploying-PhotoSite-Application-to-DockerHub-as-a-Container)
 
-**<u> URL SHOWING STEPS ON CREATING S3 BUCKET</u> -** []()
+**<u> URL SHOWING STEPS ON CREATING S3 BUCKET</u> -** [https://github.com/akshithcsueb/PhotoSite/wiki/AWS-S3-Bucket-Creation](https://github.com/akshithcsueb/PhotoSite/wiki/AWS-S3-Bucket-Creation)
 
 **<u> PHOTOSITE APPLICATION ON EC2</u> -** []()
 
